@@ -2,5 +2,5 @@ local _ = require("gettext")
 return {
     fullname    = _("Skyscraper"),
     description = _("Place buildings by skyline clues"),
-    version     = "1.6.8",
+    version     = "1.7.0",
 }
